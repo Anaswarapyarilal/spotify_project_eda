@@ -1,4 +1,5 @@
 # spotify_project_eda
+
 # Exploratory Data Analysis – Spotify Songs Dataset
 
 ## 📌 Project Overview
@@ -36,3 +37,6 @@ patterns in popularity, energy, danceability, tempo, and mood.
 1. Install required libraries
 2. Open the notebook in Jupyter
 3. Run all cells
+
+# Conclusion:
+# This EDA helped understand which audio features influence song popularity
